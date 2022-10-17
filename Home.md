@@ -12,6 +12,6 @@ This wiki will contain the following sections:
 
 - Networking Tools: traceroute
 
--Networking Tools: whois
+- Networking Tools: whois
 
--Networking Tools: dig
+- Networking Tools: dig

@@ -8,7 +8,7 @@ OSI Model: Open Systems Interconnection Model - a standardized model which is us
 
 ![image](https://user-images.githubusercontent.com/105885986/196232843-9c6e6d90-719e-45c3-b220-98cc7bcd006e.png)
 
-**Mnemonic: (A)ll (P)eople (S)eem (T)o (N)eed (D)ata (P)hysical**
+**Mnemonic: (A)ll (P)eople (S)eem (T)o (N)eed (D)ata (P)rocessing**
 
 **Layer 7: Application**
 
